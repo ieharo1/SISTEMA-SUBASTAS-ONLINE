@@ -1,0 +1,1 @@
+export interface Subasta {\n  id?: number;\n  productoId?: number;\n  fechaInicio?: string;\n  fechaFin?: string;\n  precioInicial?: number;\n  estado?: string;\n}}\n

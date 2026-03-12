@@ -1,0 +1,1 @@
+export interface Ganador {\n  id?: number;\n  subastaId?: number;\n  usuarioId?: number;\n  montoFinal?: number;\n  fecha?: string;\n}}\n

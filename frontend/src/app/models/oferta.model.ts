@@ -1,0 +1,1 @@
+export interface Oferta {\n  id?: number;\n  subastaId?: number;\n  usuarioId?: number;\n  monto?: number;\n  fecha?: string;\n}}\n
